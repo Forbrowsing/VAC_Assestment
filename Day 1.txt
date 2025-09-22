@@ -1,0 +1,10 @@
+1.printing personal information (class name is print)
+2. data types
+3.arithmatic operation
+4. even or odd
+5.looping statement (ase)
+6. looping statement dsec
+7. Array list
+8. list interface
+9. string program
+10. my choice ( Array)
